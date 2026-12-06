@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Projet : IA Market
+    Fichier : activity_commande.xml
+    Description : Interface graphique de validation de la commande (récapitulatif, paiement, facturation)
+    Responsable(s) :
+     - BENGANA Amine
+-->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/background"
+    android:orientation="vertical"
+    tools:context=".activities.CommandeActivity">
+
+    <include layout="@layout/toolbar" />
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="@dimen/marge_ecran">
+
+            <!-- Récapitulatif -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/section_recapitulatif"
+                android:textAppearance="@style/TextAppearance.IAMarket.Section" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/espace_petit"
+                android:background="@drawable/bg_card"
+                android:orientation="vertical"
+                android:padding="@dimen/espace_grand">
+
+                <TextView
+                    android:id="@+id/tvRecapNombre"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:textAppearance="@style/TextAppearance.IAMarket.Libelle"
+                    tools:text="2 outils dans la commande" />
+
+                <TextView
+                    android:id="@+id/tvRecapTotal"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="4dp"
+                    android:textColor="@color/primary"
+                    android:textSize="@dimen/texte_grand_titre"
+                    android:textStyle="bold"
+                    tools:text="248,00 DH" />
+            </LinearLayout>
+
+            <!-- Paiement -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/espace_grand"
+                android:text="@string/section_paiement"
+                android:textAppearance="@style/TextAppearance.IAMarket.Section" />
+
+            <Spinner
+                android:id="@+id/spModePaiement"
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/hauteur_champ"
+                android:layout_marginTop="@dimen/espace_petit"
+                android:background="@drawable/bg_spinner"
+                android:entries="@array/modes_paiement"
+                android:paddingStart="@dimen/espace_petit"
+                android:paddingEnd="40dp" />
+
+            <!-- Facturation -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/espace_grand"
+                android:text="@string/section_facturation"
+                android:textAppearance="@style/TextAppearance.IAMarket.Section" />
+
+            <EditText
+                android:id="@+id/etNomFacture"
+                style="@style/Widget.IAMarket.Champ"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:autofillHints="name"
+                android:hint="@string/hint_nom_facture"
+                android:inputType="textPersonName|textCapWords" />
+
+            <EditText
+                android:id="@+id/etEmailFacture"
+                style="@style/Widget.IAMarket.Champ"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:autofillHints="emailAddress"
+                android:hint="@string/hint_email_facture"
+                android:inputType="textEmailAddress" />
+
+            <CheckBox
+                android:id="@+id/cbConditionsVente"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/espace_moyen"
+                android:text="@string/accepter_conditions_vente"
+                android:textColor="@color/text_primary" />
+
+            <Button
+                android:id="@+id/btnConfirmerAchat"
+                style="@style/Widget.IAMarket.BoutonPrincipal"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/espace_grand"
+                android:text="@string/btn_confirmer_achat" />
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

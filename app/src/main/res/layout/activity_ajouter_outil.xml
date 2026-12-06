@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Projet : IA Market
+    Fichier : activity_ajouter_outil.xml
+    Description : Interface graphique de publication d'un nouvel outil (formulaire du vendeur)
+    Responsable(s) :
+     - BENGANA Amine
+-->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/background"
+    android:orientation="vertical"
+    tools:context=".activities.AjouterOutilActivity">
+
+    <include layout="@layout/toolbar" />
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="@dimen/marge_ecran">
+
+            <TextView
+                android:id="@+id/tvVendeurPublication"
+                style="@style/Widget.IAMarket.Badge"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/bg_badge_prix"
+                android:padding="@dimen/espace_moyen"
+                android:textColor="@color/primary"
+                tools:text="Publié par : Vendeur Démo" />
+
+            <EditText
+                android:id="@+id/etNomOutil"
+                style="@style/Widget.IAMarket.Champ"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="@string/hint_nom_outil"
+                android:importantForAutofill="no"
+                android:inputType="textCapSentences" />
+
+            <EditText
+                android:id="@+id/etDescriptionOutil"
+                style="@style/Widget.IAMarket.Champ"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="top|start"
+                android:hint="@string/hint_description_outil"
+                android:importantForAutofill="no"
+                android:inputType="textMultiLine|textCapSentences"
+                android:minLines="3" />
+
+            <EditText
+                android:id="@+id/etPrixOutil"
+                style="@style/Widget.IAMarket.Champ"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="@string/hint_prix_outil"
+                android:importantForAutofill="no"
+                android:inputType="numberDecimal" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/espace_grand"
+                android:text="@string/label_categorie"
+                android:textAppearance="@style/TextAppearance.IAMarket.Section" />
+
+            <Spinner
+                android:id="@+id/spCategorieOutil"
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/hauteur_champ"
+                android:layout_marginTop="@dimen/espace_petit"
+                android:background="@drawable/bg_spinner"
+                android:paddingStart="@dimen/espace_petit"
+                android:paddingEnd="40dp" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/espace_grand"
+                android:text="@string/section_options"
+                android:textAppearance="@style/TextAppearance.IAMarket.Section" />
+
+            <CheckBox
+                android:id="@+id/cbEssaiGratuit"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:text="@string/option_essai_gratuit"
+                android:textColor="@color/text_primary" />
+
+            <CheckBox
+                android:id="@+id/cbApiDisponible"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/option_api"
+                android:textColor="@color/text_primary" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/espace_grand"
+                android:orientation="horizontal">
+
+                <Button
+                    android:id="@+id/btnAnnuler"
+                    style="@style/Widget.IAMarket.BoutonSecondaire"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginEnd="@dimen/espace_petit"
+                    android:layout_weight="1"
+                    android:text="@string/annuler" />
+
+                <Button
+                    android:id="@+id/btnPublier"
+                    style="@style/Widget.IAMarket.BoutonPrincipal"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="@dimen/espace_petit"
+                    android:layout_weight="1"
+                    android:text="@string/btn_publier" />
+            </LinearLayout>
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

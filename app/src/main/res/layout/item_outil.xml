@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Projet : IA Market
+    Fichier : item_outil.xml
+    Description : Ligne de la ListView représentant un outil (icône, nom, vendeur, prix, bouton du PopupMenu)
+    Responsable(s) :
+     - GACIMI Taha
+-->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@drawable/bg_card"
+    android:descendantFocusability="blocksDescendants"
+    android:foreground="?attr/selectableItemBackground"
+    android:gravity="center_vertical"
+    android:orientation="horizontal"
+    android:padding="@dimen/espace_moyen">
+
+    <!-- Icône de la catégorie dans un cercle -->
+    <FrameLayout
+        android:layout_width="52dp"
+        android:layout_height="52dp"
+        android:background="@drawable/bg_icon_cercle">
+
+        <ImageView
+            android:id="@+id/ivIconeOutil"
+            android:layout_width="28dp"
+            android:layout_height="28dp"
+            android:layout_gravity="center"
+            android:contentDescription="@string/cd_icone_categorie"
+            tools:src="@drawable/ic_cat_chatbot" />
+    </FrameLayout>
+
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="@dimen/espace_moyen"
+        android:layout_weight="1"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/tvNomOutil"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:ellipsize="end"
+            android:maxLines="1"
+            android:textColor="@color/text_primary"
+            android:textSize="@dimen/texte_moyen"
+            android:textStyle="bold"
+            tools:text="ChatPro Assistant" />
+
+        <TextView
+            android:id="@+id/tvInfosOutil"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="2dp"
+            android:ellipsize="end"
+            android:maxLines="1"
+            android:textAppearance="@style/TextAppearance.IAMarket.Libelle"
+            tools:text="NeoLabs • Chatbot" />
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:orientation="horizontal">
+
+            <TextView
+                android:id="@+id/tvPrixOutil"
+                style="@style/Widget.IAMarket.Badge"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:background="@drawable/bg_badge_prix"
+                android:textColor="@color/primary"
+                tools:text="149,00 DH / mois" />
+
+            <TextView
+                android:id="@+id/tvEssaiOutil"
+                style="@style/Widget.IAMarket.Badge"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="6dp"
+                android:background="@drawable/bg_badge_succes"
+                android:text="@string/badge_essai_gratuit"
+                android:textColor="@color/success" />
+        </LinearLayout>
+    </LinearLayout>
+
+    <!-- Bouton qui ouvre le PopupMenu -->
+    <ImageButton
+        android:id="@+id/btnMenuOutil"
+        android:layout_width="40dp"
+        android:layout_height="40dp"
+        android:background="?attr/selectableItemBackgroundBorderless"
+        android:contentDescription="@string/cd_menu_outil"
+        android:focusable="false"
+        android:focusableInTouchMode="false"
+        android:src="@drawable/ic_more_vert" />
+</LinearLayout>

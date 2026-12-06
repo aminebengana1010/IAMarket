@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Projet : IA Market
+    Fichier : bg_icon_cercle_blanc.xml
+    Description : Cercle blanc de l'icône dans l'en-tête de l'écran de détails
+    Responsable(s) :
+     - GACIMI Taha
+-->
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="oval">
+    <solid android:color="@color/surface" />
+</shape>

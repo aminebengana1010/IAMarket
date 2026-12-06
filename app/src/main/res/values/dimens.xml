@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Projet : IA Market
+    Fichier : dimens.xml
+    Description : Marges, espacements et tailles de texte communs
+    Responsable(s) :
+     - AHMICH Houssam
+     - GACIMI Taha
+     - BENGANA Amine
+-->
+<resources>
+    <dimen name="marge_ecran">20dp</dimen>
+    <dimen name="espace_petit">8dp</dimen>
+    <dimen name="espace_moyen">12dp</dimen>
+    <dimen name="espace_grand">20dp</dimen>
+    <dimen name="hauteur_bouton">52dp</dimen>
+    <dimen name="hauteur_champ">50dp</dimen>
+
+    <dimen name="texte_petit">13sp</dimen>
+    <dimen name="texte_normal">15sp</dimen>
+    <dimen name="texte_moyen">17sp</dimen>
+    <dimen name="texte_titre">22sp</dimen>
+    <dimen name="texte_grand_titre">28sp</dimen>
+</resources>

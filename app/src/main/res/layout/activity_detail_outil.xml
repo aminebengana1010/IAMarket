@@ -1,0 +1,262 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Projet : IA Market
+    Fichier : activity_detail_outil.xml
+    Description : Interface graphique des détails d'un outil (en-tête, caractéristiques en TableLayout,
+                  choix de la formule, réservation d'une démo, ajout au panier)
+    Responsable(s) :
+     - GACIMI Taha
+-->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/background"
+    android:orientation="vertical"
+    tools:context=".activities.DetailOutilActivity">
+
+    <include layout="@layout/toolbar" />
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <!-- En-tête en dégradé avec l'icône de la catégorie -->
+            <FrameLayout
+                android:layout_width="match_parent"
+                android:layout_height="150dp"
+                android:background="@drawable/bg_header_degrade">
+
+                <FrameLayout
+                    android:layout_width="96dp"
+                    android:layout_height="96dp"
+                    android:layout_gravity="center"
+                    android:background="@drawable/bg_icon_cercle_blanc">
+
+                    <ImageView
+                        android:id="@+id/ivIconeDetail"
+                        android:layout_width="52dp"
+                        android:layout_height="52dp"
+                        android:layout_gravity="center"
+                        android:contentDescription="@string/cd_icone_categorie"
+                        tools:src="@drawable/ic_cat_chatbot" />
+                </FrameLayout>
+            </FrameLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="@dimen/marge_ecran">
+
+                <TextView
+                    android:id="@+id/tvNomDetail"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:textColor="@color/text_primary"
+                    android:textSize="@dimen/texte_titre"
+                    android:textStyle="bold"
+                    tools:text="ChatPro Assistant" />
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="4dp"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal">
+
+                    <TextView
+                        android:id="@+id/tvVendeurDetail"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:textAppearance="@style/TextAppearance.IAMarket.Libelle"
+                        tools:text="par NeoLabs" />
+
+                    <TextView
+                        android:id="@+id/tvCategorieDetail"
+                        style="@style/Widget.IAMarket.Badge"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="@dimen/espace_petit"
+                        android:background="@drawable/bg_badge_prix"
+                        android:textColor="@color/primary"
+                        tools:text="Chatbot" />
+                </LinearLayout>
+
+                <TextView
+                    android:id="@+id/tvDescriptionDetail"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/espace_moyen"
+                    android:lineSpacingExtra="3dp"
+                    android:textColor="@color/text_primary"
+                    android:textSize="@dimen/texte_normal"
+                    tools:text="Assistant conversationnel pour répondre aux questions de vos clients." />
+
+                <!-- Caractéristiques (TableLayout) -->
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/espace_grand"
+                    android:text="@string/section_caracteristiques"
+                    android:textAppearance="@style/TextAppearance.IAMarket.Section" />
+
+                <TableLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/espace_petit"
+                    android:background="@drawable/bg_card"
+                    android:padding="@dimen/espace_moyen"
+                    android:stretchColumns="1">
+
+                    <TableRow
+                        android:paddingTop="5dp"
+                        android:paddingBottom="5dp">
+
+                        <TextView
+                            android:text="@string/label_categorie_table"
+                            android:textAppearance="@style/TextAppearance.IAMarket.Libelle" />
+
+                        <TextView
+                            android:id="@+id/tvValCategorie"
+                            android:gravity="end"
+                            android:textAppearance="@style/TextAppearance.IAMarket.Valeur" />
+                    </TableRow>
+
+                    <TableRow
+                        android:paddingTop="5dp"
+                        android:paddingBottom="5dp">
+
+                        <TextView
+                            android:text="@string/label_prix_mensuel"
+                            android:textAppearance="@style/TextAppearance.IAMarket.Libelle" />
+
+                        <TextView
+                            android:id="@+id/tvValPrixMensuel"
+                            android:gravity="end"
+                            android:textAppearance="@style/TextAppearance.IAMarket.Valeur" />
+                    </TableRow>
+
+                    <TableRow
+                        android:paddingTop="5dp"
+                        android:paddingBottom="5dp">
+
+                        <TextView
+                            android:text="@string/label_prix_annuel"
+                            android:textAppearance="@style/TextAppearance.IAMarket.Libelle" />
+
+                        <TextView
+                            android:id="@+id/tvValPrixAnnuel"
+                            android:gravity="end"
+                            android:textAppearance="@style/TextAppearance.IAMarket.Valeur" />
+                    </TableRow>
+
+                    <TableRow
+                        android:paddingTop="5dp"
+                        android:paddingBottom="5dp">
+
+                        <TextView
+                            android:text="@string/label_essai_gratuit"
+                            android:textAppearance="@style/TextAppearance.IAMarket.Libelle" />
+
+                        <TextView
+                            android:id="@+id/tvValEssai"
+                            android:gravity="end"
+                            android:textAppearance="@style/TextAppearance.IAMarket.Valeur" />
+                    </TableRow>
+
+                    <TableRow
+                        android:paddingTop="5dp"
+                        android:paddingBottom="5dp">
+
+                        <TextView
+                            android:text="@string/label_api"
+                            android:textAppearance="@style/TextAppearance.IAMarket.Libelle" />
+
+                        <TextView
+                            android:id="@+id/tvValApi"
+                            android:gravity="end"
+                            android:textAppearance="@style/TextAppearance.IAMarket.Valeur" />
+                    </TableRow>
+                </TableLayout>
+
+                <!-- Choix de la formule (RadioButton) -->
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/espace_grand"
+                    android:text="@string/section_formule"
+                    android:textAppearance="@style/TextAppearance.IAMarket.Section" />
+
+                <RadioGroup
+                    android:id="@+id/rgFormule"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/espace_petit"
+                    android:background="@drawable/bg_card"
+                    android:orientation="vertical"
+                    android:padding="@dimen/espace_petit">
+
+                    <RadioButton
+                        android:id="@+id/rbMensuelle"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:checked="true"
+                        tools:text="Mensuelle : 149,00 DH / mois" />
+
+                    <RadioButton
+                        android:id="@+id/rbAnnuelle"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        tools:text="Annuelle : 1490,00 DH / an (2 mois offerts)" />
+                </RadioGroup>
+
+                <TextView
+                    android:id="@+id/tvPrixChoisi"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/espace_moyen"
+                    android:textColor="@color/primary"
+                    android:textSize="@dimen/texte_moyen"
+                    android:textStyle="bold"
+                    tools:text="À payer : 149,00 DH" />
+
+                <TextView
+                    android:id="@+id/tvDemoReservee"
+                    style="@style/Widget.IAMarket.Badge"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/espace_moyen"
+                    android:background="@drawable/bg_badge_succes"
+                    android:padding="@dimen/espace_moyen"
+                    android:textColor="@color/success"
+                    android:visibility="gone"
+                    tools:text="Démo réservée le 25/11/2026 à 10:00"
+                    tools:visibility="visible" />
+
+                <Button
+                    android:id="@+id/btnReserverDemo"
+                    style="@style/Widget.IAMarket.BoutonSecondaire"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/espace_grand"
+                    android:text="@string/btn_reserver_demo" />
+
+                <Button
+                    android:id="@+id/btnAjouterPanier"
+                    style="@style/Widget.IAMarket.BoutonPrincipal"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/espace_moyen"
+                    android:text="@string/btn_ajouter_panier" />
+            </LinearLayout>
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

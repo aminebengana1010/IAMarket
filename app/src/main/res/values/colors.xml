@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Projet : IA Market
+    Fichier : colors.xml
+    Description : Palette de couleurs centralisée de l'application
+    Responsable(s) :
+     - AHMICH Houssam
+     - GACIMI Taha
+     - BENGANA Amine
+-->
+<resources>
+    <!-- Couleurs principales -->
+    <color name="primary">#4F46E5</color>
+    <color name="primary_dark">#3730A3</color>
+    <color name="primary_light">#E0E7FF</color>
+    <color name="accent">#06B6D4</color>
+
+    <!-- Fonds et surfaces -->
+    <color name="background">#F4F5FB</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="border">#E5E7EB</color>
+
+    <!-- Textes -->
+    <color name="text_primary">#111827</color>
+    <color name="text_secondary">#6B7280</color>
+
+    <!-- États -->
+    <color name="success">#047857</color>
+    <color name="success_light">#D1FAE5</color>
+    <color name="danger">#DC2626</color>
+    <color name="desactive">#A5B4FC</color>
+
+    <!-- Utilitaires -->
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="transparent">#00000000</color>
+    <color name="ic_launcher_background">#4F46E5</color>
+</resources>

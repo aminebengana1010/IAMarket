@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Projet : IA Market
+    Fichier : activity_login.xml
+    Description : Interface graphique de connexion (logo, e-mail, mot de passe, se souvenir de moi)
+    Responsable(s) :
+     - AHMICH Houssam
+-->
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/background"
+    android:fillViewport="true"
+    tools:context=".activities.LoginActivity">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="@dimen/marge_ecran">
+
+        <!-- Logo : cercle en dégradé (FrameLayout) + icône -->
+        <FrameLayout
+            android:id="@+id/frameLogo"
+            android:layout_width="96dp"
+            android:layout_height="96dp"
+            android:layout_marginTop="24dp"
+            android:background="@drawable/bg_logo_cercle"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent">
+
+            <ImageView
+                android:layout_width="56dp"
+                android:layout_height="56dp"
+                android:layout_gravity="center"
+                android:contentDescription="@string/cd_logo"
+                android:src="@drawable/ic_logo_sparkle" />
+        </FrameLayout>
+
+        <TextView
+            android:id="@+id/tvTitreApp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/espace_moyen"
+            android:text="@string/app_name"
+            android:textColor="@color/primary"
+            android:textSize="@dimen/texte_grand_titre"
+            android:textStyle="bold"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/frameLogo" />
+
+        <TextView
+            android:id="@+id/tvSlogan"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:text="@string/slogan"
+            android:textAppearance="@style/TextAppearance.IAMarket.Libelle"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/tvTitreApp" />
+
+        <!-- Formulaire de connexion -->
+        <LinearLayout
+            android:id="@+id/formConnexion"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="28dp"
+            android:background="@drawable/bg_card"
+            android:orientation="vertical"
+            android:padding="@dimen/espace_grand"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/tvSlogan">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/titre_connexion"
+                android:textAppearance="@style/TextAppearance.IAMarket.Section" />
+
+            <EditText
+                android:id="@+id/etEmail"
+                style="@style/Widget.IAMarket.Champ"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:autofillHints="emailAddress"
+                android:hint="@string/hint_email"
+                android:inputType="textEmailAddress" />
+
+            <EditText
+                android:id="@+id/etMotDePasse"
+                style="@style/Widget.IAMarket.Champ"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:autofillHints="password"
+                android:hint="@string/hint_mot_de_passe"
+                android:inputType="textPassword" />
+
+            <CheckBox
+                android:id="@+id/cbSouvenir"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/espace_petit"
+                android:text="@string/se_souvenir"
+                android:textColor="@color/text_primary" />
+
+            <Button
+                android:id="@+id/btnConnexion"
+                style="@style/Widget.IAMarket.BoutonPrincipal"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/espace_moyen"
+                android:text="@string/btn_connexion" />
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/tvCreerCompte"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/espace_moyen"
+            android:padding="@dimen/espace_moyen"
+            android:text="@string/lien_creer_compte"
+            android:textColor="@color/primary"
+            android:textSize="@dimen/texte_normal"
+            android:textStyle="bold"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/formConnexion" />
+
+        <TextView
+            android:id="@+id/tvCompteDemo"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:text="@string/info_comptes_demo"
+            android:textAppearance="@style/TextAppearance.IAMarket.Libelle"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/tvCreerCompte" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</ScrollView>

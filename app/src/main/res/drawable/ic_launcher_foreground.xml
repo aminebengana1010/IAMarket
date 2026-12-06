@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Projet : IA Market
+    Fichier : ic_launcher_foreground.xml
+    Description : Premier plan de l'icône adaptative de l'application
+    Responsable(s) :
+     - AHMICH Houssam
+     - GACIMI Taha
+     - BENGANA Amine
+-->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path
+        android:fillColor="@color/white"
+        android:pathData="M52,34L56.5,51.5L74,56L56.5,60.5L52,78L47.5,60.5L30,56L47.5,51.5Z" />
+    <path
+        android:fillColor="@color/white"
+        android:pathData="M70,32L71.6,36.4L76,38L71.6,39.6L70,44L68.4,39.6L64,38L68.4,36.4Z" />
+</vector>

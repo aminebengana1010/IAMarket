@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Projet : IA Market
+    Fichier : themes.xml
+    Description : Thème global de l'application et styles des composants réutilisables
+    Responsable(s) :
+     - AHMICH Houssam
+     - GACIMI Taha
+     - BENGANA Amine
+-->
+<resources>
+
+    <!-- Thème appliqué à toute l'application (voir AndroidManifest.xml) -->
+    <style name="Theme.IAMarket" parent="Theme.AppCompat.Light.NoActionBar">
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorPrimaryDark">@color/primary_dark</item>
+        <item name="colorAccent">@color/primary</item>
+        <item name="colorControlNormal">@color/text_secondary</item>
+        <item name="colorControlActivated">@color/primary</item>
+        <item name="android:windowBackground">@color/background</item>
+        <item name="android:textColorPrimary">@color/text_primary</item>
+        <item name="android:textColorSecondary">@color/text_secondary</item>
+    </style>
+
+    <!-- Barre d'outils (Toolbar) -->
+    <style name="Widget.IAMarket.Toolbar" parent="Widget.AppCompat.Toolbar">
+        <item name="android:background">@color/primary</item>
+        <item name="titleTextColor">@color/white</item>
+        <item name="subtitleTextColor">@color/primary_light</item>
+    </style>
+
+    <!-- Champ de saisie -->
+    <style name="Widget.IAMarket.Champ" parent="Widget.AppCompat.EditText">
+        <item name="android:background">@drawable/bg_input</item>
+        <item name="android:minHeight">@dimen/hauteur_champ</item>
+        <item name="android:paddingStart">14dp</item>
+        <item name="android:paddingEnd">14dp</item>
+        <item name="android:paddingTop">10dp</item>
+        <item name="android:paddingBottom">10dp</item>
+        <item name="android:layout_marginTop">@dimen/espace_moyen</item>
+        <item name="android:textSize">@dimen/texte_normal</item>
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:textColorHint">@color/text_secondary</item>
+    </style>
+
+    <!-- Bouton principal (fond plein) -->
+    <style name="Widget.IAMarket.BoutonPrincipal" parent="Widget.AppCompat.Button">
+        <item name="android:background">@drawable/bg_button_primary</item>
+        <item name="android:minHeight">@dimen/hauteur_bouton</item>
+        <item name="android:textColor">@color/white</item>
+        <item name="android:textSize">@dimen/texte_normal</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:stateListAnimator">@null</item>
+    </style>
+
+    <!-- Bouton secondaire (contour) -->
+    <style name="Widget.IAMarket.BoutonSecondaire" parent="Widget.AppCompat.Button">
+        <item name="android:background">@drawable/bg_button_secondary</item>
+        <item name="android:minHeight">@dimen/hauteur_bouton</item>
+        <item name="android:textColor">@color/primary</item>
+        <item name="android:textSize">@dimen/texte_normal</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:stateListAnimator">@null</item>
+    </style>
+
+    <!-- Titre de section -->
+    <style name="TextAppearance.IAMarket.Section" parent="TextAppearance.AppCompat">
+        <item name="android:textSize">@dimen/texte_moyen</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/text_primary</item>
+    </style>
+
+    <!-- Petit libellé gris -->
+    <style name="TextAppearance.IAMarket.Libelle" parent="TextAppearance.AppCompat">
+        <item name="android:textSize">@dimen/texte_petit</item>
+        <item name="android:textColor">@color/text_secondary</item>
+    </style>
+
+    <!-- Valeur dans le tableau des caractéristiques -->
+    <style name="TextAppearance.IAMarket.Valeur" parent="TextAppearance.AppCompat">
+        <item name="android:textSize">@dimen/texte_normal</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/text_primary</item>
+    </style>
+
+    <!-- Badge arrondi (prix, catégorie, essai gratuit) -->
+    <style name="Widget.IAMarket.Badge" parent="">
+        <item name="android:paddingStart">10dp</item>
+        <item name="android:paddingEnd">10dp</item>
+        <item name="android:paddingTop">3dp</item>
+        <item name="android:paddingBottom">3dp</item>
+        <item name="android:textSize">12sp</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+</resources>

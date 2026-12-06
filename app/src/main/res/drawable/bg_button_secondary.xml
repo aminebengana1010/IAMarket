@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Projet : IA Market
+    Fichier : bg_button_secondary.xml
+    Description : Ressource shape (selector) du bouton secondaire avec contour
+    Responsable(s) :
+     - BENGANA Amine
+-->
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:state_pressed="true">
+        <shape android:shape="rectangle">
+            <corners android:radius="12dp" />
+            <solid android:color="@color/primary_light" />
+            <stroke android:width="1.5dp" android:color="@color/primary" />
+        </shape>
+    </item>
+    <item>
+        <shape android:shape="rectangle">
+            <corners android:radius="12dp" />
+            <solid android:color="@color/surface" />
+            <stroke android:width="1.5dp" android:color="@color/primary" />
+        </shape>
+    </item>
+</selector>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Projet : IA Market
+    Fichier : arrays.xml
+    Description : Listes statiques (modes de paiement de la commande)
+    Responsable(s) :
+     - BENGANA Amine
+-->
+<resources>
+    <string-array name="modes_paiement">
+        <item>Carte bancaire</item>
+        <item>PayPal</item>
+        <item>Virement bancaire</item>
+        <item>Paiement en agence</item>
+    </string-array>
+</resources>

@@ -1,0 +1,172 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Projet : IA Market
+    Fichier : strings.xml
+    Description : Textes centralisés de l'application (écrans, menus, messages, boîtes de dialogue)
+    Responsable(s) :
+     - AHMICH Houssam
+     - GACIMI Taha
+     - BENGANA Amine
+-->
+<resources>
+    <string name="app_name">IA Market</string>
+    <string name="slogan">La marketplace des outils d’intelligence artificielle</string>
+
+    <!-- Boutons et mots communs -->
+    <string name="ok">OK</string>
+    <string name="oui">Oui</string>
+    <string name="non">Non</string>
+    <string name="annuler">Annuler</string>
+    <string name="confirmer">Confirmer</string>
+    <string name="retirer">Retirer</string>
+    <string name="vider">Vider</string>
+    <string name="abandonner">Abandonner</string>
+    <string name="continuer">Continuer la saisie</string>
+    <string name="invite">Invité</string>
+
+    <!-- Descriptions pour l'accessibilité -->
+    <string name="cd_logo">Logo IA Market</string>
+    <string name="cd_icone_categorie">Icône de la catégorie</string>
+    <string name="cd_menu_outil">Plus d’actions</string>
+
+    <!-- Connexion (LoginActivity) -->
+    <string name="titre_connexion">Connexion</string>
+    <string name="hint_email">Adresse e-mail</string>
+    <string name="hint_mot_de_passe">Mot de passe</string>
+    <string name="se_souvenir">Se souvenir de moi</string>
+    <string name="btn_connexion">Se connecter</string>
+    <string name="lien_creer_compte">Pas encore de compte ? Créer un compte</string>
+    <string name="info_comptes_demo">Comptes de démo (mot de passe : 1234)\nvendeur@iamarket.ma • acheteur@iamarket.ma</string>
+    <string name="titre_echec_connexion">Connexion impossible</string>
+    <string name="msg_identifiants_incorrects">L’adresse e-mail ou le mot de passe est incorrect. Vérifiez vos informations et réessayez.</string>
+    <string name="msg_compte_cree">Compte créé ! Saisissez votre mot de passe pour vous connecter.</string>
+
+    <!-- Inscription (InscriptionActivity) -->
+    <string name="titre_inscription">Créer un compte</string>
+    <string name="sous_titre_inscription">Rejoignez IA Market pour acheter ou vendre des outils d’IA.</string>
+    <string name="hint_nom_complet">Nom complet</string>
+    <string name="hint_confirmation">Confirmer le mot de passe</string>
+    <string name="label_type_compte">Type de compte</string>
+    <string name="type_acheteur">Acheteur</string>
+    <string name="type_vendeur">Vendeur</string>
+    <string name="accepter_conditions">J’accepte les conditions d’utilisation</string>
+    <string name="btn_inscrire">S’inscrire</string>
+
+    <!-- Accueil (AccueilActivity) -->
+    <string name="format_bienvenue">Bonjour, %1$s</string>
+    <string name="label_categorie">Catégorie</string>
+    <string name="toutes_categories">Toutes les catégories</string>
+    <string name="msg_liste_vide">Aucun outil dans cette catégorie pour le moment.</string>
+    <string name="msg_etat_restaure">Orientation changée : la catégorie choisie a été conservée</string>
+    <string name="format_vendeur_categorie">%1$s • %2$s</string>
+    <string name="format_prix_mois">%1$.2f DH / mois</string>
+    <string name="badge_essai_gratuit">Essai gratuit</string>
+    <string name="format_ajoute_panier">%1$s a été ajouté au panier</string>
+    <string name="format_deja_panier">%1$s est déjà dans votre panier</string>
+    <string name="format_outil_publie">%1$s est maintenant en vente !</string>
+    <plurals name="nombre_outils">
+        <item quantity="one">%1$d outil disponible</item>
+        <item quantity="other">%1$d outils disponibles</item>
+    </plurals>
+
+    <!-- Menus -->
+    <string name="menu_panier">Panier</string>
+    <string name="format_menu_panier">Panier (%1$d)</string>
+    <string name="menu_publier">Publier un outil</string>
+    <string name="menu_a_propos">À propos</string>
+    <string name="menu_deconnexion">Déconnexion</string>
+    <string name="menu_vider_panier">Vider le panier</string>
+    <string name="popup_voir_details">Voir les détails</string>
+    <string name="popup_ajouter_panier">Ajouter au panier</string>
+
+    <!-- Boîtes de dialogue de l'accueil -->
+    <string name="titre_a_propos">À propos d’IA Market</string>
+    <string name="msg_a_propos">IA Market, version 1.0\nMarketplace d’outils d’intelligence artificielle.\n\nProjet du module Développement Mobile – EMSI 2026-2027.\nGroupe 6 : AHMICH Houssam, GACIMI Taha, BENGANA Amine.</string>
+    <string name="titre_deconnexion">Déconnexion</string>
+    <string name="msg_confirmer_deconnexion">Voulez-vous vraiment vous déconnecter ? Votre panier sera vidé.</string>
+    <string name="titre_merci">Merci pour votre achat !</string>
+
+    <!-- Détails d'un outil (DetailOutilActivity) -->
+    <string name="titre_details">Détails de l’outil</string>
+    <string name="err_outil_introuvable">Outil introuvable</string>
+    <string name="format_par_vendeur">par %1$s</string>
+    <string name="section_caracteristiques">Caractéristiques</string>
+    <string name="label_categorie_table">Catégorie</string>
+    <string name="label_prix_mensuel">Prix mensuel</string>
+    <string name="label_prix_annuel">Prix annuel</string>
+    <string name="label_essai_gratuit">Essai gratuit</string>
+    <string name="label_api">API disponible</string>
+    <string name="format_prix">%1$.2f DH</string>
+    <string name="section_formule">Choisir une formule</string>
+    <string name="formule_mensuelle">Mensuelle</string>
+    <string name="formule_annuelle">Annuelle</string>
+    <string name="format_formule_mensuelle">Mensuelle : %1$.2f DH / mois</string>
+    <string name="format_formule_annuelle">Annuelle : %1$.2f DH / an (2 mois offerts)</string>
+    <string name="format_prix_a_payer">À payer : %1$.2f DH</string>
+    <string name="btn_reserver_demo">Réserver une démo</string>
+    <string name="btn_ajouter_panier">Ajouter au panier</string>
+    <string name="titre_reserver_demo">Réserver une démo</string>
+    <string name="format_confirmer_demo">Réserver une démonstration de %1$s le %2$s à %3$s ?</string>
+    <string name="format_demo_reservee">Démo réservée le %1$s à %2$s</string>
+    <string name="msg_demo_reservee">Démo réservée, le vendeur vous contactera.</string>
+    <string name="err_date_passee">Cette heure est déjà passée, choisissez un autre moment.</string>
+
+    <!-- Panier (PanierActivity) -->
+    <string name="titre_panier">Mon panier</string>
+    <string name="aide_retrait_panier">Touchez un outil pour le retirer du panier.</string>
+    <string name="msg_panier_vide">Votre panier est vide.\nAjoutez des outils depuis le catalogue.</string>
+    <string name="format_ligne_panier">%1$s : %2$.2f DH</string>
+    <string name="format_ajoute_panier_formule">%1$s (formule %2$s) ajouté au panier</string>
+    <string name="label_total">Total</string>
+    <string name="btn_commander">Commander</string>
+    <string name="titre_retirer">Retirer l’outil</string>
+    <string name="format_confirmer_retrait">Retirer %1$s de votre panier ?</string>
+    <string name="format_outil_retire">%1$s a été retiré du panier</string>
+    <string name="titre_vider_panier">Vider le panier</string>
+    <string name="msg_confirmer_vider">Tous les outils seront retirés du panier. Continuer ?</string>
+    <string name="msg_panier_deja_vide">Le panier est déjà vide</string>
+
+    <!-- Commande (CommandeActivity) -->
+    <string name="titre_commande">Validation de la commande</string>
+    <string name="section_recapitulatif">Récapitulatif</string>
+    <string name="section_paiement">Mode de paiement</string>
+    <string name="section_facturation">Facturation</string>
+    <string name="hint_nom_facture">Nom sur la facture</string>
+    <string name="hint_email_facture">E-mail pour recevoir la facture</string>
+    <string name="accepter_conditions_vente">J’accepte les conditions générales de vente</string>
+    <string name="btn_confirmer_achat">Confirmer l’achat</string>
+    <string name="titre_confirmer_achat">Confirmer l’achat</string>
+    <string name="format_numero_commande">CMD-%1$d</string>
+    <string name="format_commande_confirmee">Votre commande %1$s est confirmée.\nLes accès à vos outils ont été envoyés à %2$s.</string>
+    <plurals name="nombre_outils_commandes">
+        <item quantity="one">%1$d outil dans la commande</item>
+        <item quantity="other">%1$d outils dans la commande</item>
+    </plurals>
+    <plurals name="confirmer_commande">
+        <item quantity="one">Acheter %1$d outil pour un total de %2$.2f DH, payé par %3$s ?</item>
+        <item quantity="other">Acheter %1$d outils pour un total de %2$.2f DH, payés par %3$s ?</item>
+    </plurals>
+
+    <!-- Publication d'un outil (AjouterOutilActivity) -->
+    <string name="titre_publier">Publier un outil</string>
+    <string name="format_publie_par">Publié par : %1$s</string>
+    <string name="hint_nom_outil">Nom de l’outil</string>
+    <string name="hint_description_outil">Description (à quoi sert l’outil ?)</string>
+    <string name="hint_prix_outil">Prix par mois (DH)</string>
+    <string name="section_options">Options</string>
+    <string name="option_essai_gratuit">Essai gratuit disponible</string>
+    <string name="option_api">API disponible pour les développeurs</string>
+    <string name="btn_publier">Publier</string>
+    <string name="titre_abandonner">Abandonner la publication ?</string>
+    <string name="msg_abandonner_saisie">Les informations saisies seront perdues.</string>
+
+    <!-- Messages d'erreur -->
+    <string name="err_champ_obligatoire">Ce champ est obligatoire</string>
+    <string name="err_email_invalide">Adresse e-mail invalide</string>
+    <string name="err_email_existe">Un compte existe déjà avec cet e-mail</string>
+    <string name="err_mot_de_passe_court">Le mot de passe doit contenir au moins 4 caractères</string>
+    <string name="err_mots_de_passe_differents">Les deux mots de passe ne correspondent pas</string>
+    <string name="err_conditions">Vous devez accepter les conditions d’utilisation</string>
+    <string name="err_conditions_vente">Vous devez accepter les conditions générales de vente</string>
+    <string name="err_prix_invalide">Saisissez un prix valide (ex. : 99,90)</string>
+</resources>

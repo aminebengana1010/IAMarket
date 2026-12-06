@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Projet : IA Market
+    Fichier : activity_panier.xml
+    Description : Interface graphique du panier (liste des outils, total et bouton Commander)
+    Responsable(s) :
+     - BENGANA Amine
+-->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/background"
+    android:orientation="vertical"
+    tools:context=".activities.PanierActivity">
+
+    <include layout="@layout/toolbar" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingStart="@dimen/marge_ecran"
+        android:paddingTop="@dimen/espace_moyen"
+        android:paddingEnd="@dimen/marge_ecran"
+        android:text="@string/aide_retrait_panier"
+        android:textAppearance="@style/TextAppearance.IAMarket.Libelle" />
+
+    <!-- Liste du panier ou message « panier vide » -->
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_margin="@dimen/marge_ecran"
+        android:layout_weight="1"
+        android:background="@drawable/bg_card"
+        android:padding="@dimen/espace_petit">
+
+        <ListView
+            android:id="@+id/lvPanier"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:divider="@color/border"
+            android:dividerHeight="1dp" />
+
+        <TextView
+            android:id="@+id/tvPanierVide"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:gravity="center"
+            android:text="@string/msg_panier_vide"
+            android:textAppearance="@style/TextAppearance.IAMarket.Libelle"
+            android:visibility="gone" />
+    </FrameLayout>
+
+    <!-- Barre du bas : total + bouton Commander -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@drawable/bg_barre_bas"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:padding="@dimen/marge_ecran">
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/label_total"
+                android:textAppearance="@style/TextAppearance.IAMarket.Libelle" />
+
+            <TextView
+                android:id="@+id/tvTotal"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textColor="@color/primary"
+                android:textSize="@dimen/texte_titre"
+                android:textStyle="bold"
+                tools:text="248,00 DH" />
+        </LinearLayout>
+
+        <Button
+            android:id="@+id/btnCommander"
+            style="@style/Widget.IAMarket.BoutonPrincipal"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:paddingStart="28dp"
+            android:paddingEnd="28dp"
+            android:text="@string/btn_commander" />
+    </LinearLayout>
+</LinearLayout>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Projet : IA Market
+    Fichier : bg_logo_cercle.xml
+    Description : Cercle en dégradé du logo sur l'écran de connexion
+    Responsable(s) :
+     - AHMICH Houssam
+-->
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="oval">
+    <gradient
+        android:angle="135"
+        android:endColor="@color/accent"
+        android:startColor="@color/primary"
+        android:type="linear" />
+</shape>

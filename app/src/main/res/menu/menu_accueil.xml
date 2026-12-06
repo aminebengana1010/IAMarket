@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Projet : IA Market
+    Fichier : menu_accueil.xml
+    Description : Menu d'options (Options Menu) de l'écran d'accueil
+    Responsable(s) :
+     - GACIMI Taha
+-->
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <item
+        android:id="@+id/action_panier"
+        android:icon="@drawable/ic_panier"
+        android:title="@string/menu_panier"
+        app:showAsAction="ifRoom" />
+
+    <item
+        android:id="@+id/action_publier"
+        android:icon="@drawable/ic_ajouter"
+        android:title="@string/menu_publier"
+        app:showAsAction="ifRoom" />
+
+    <item
+        android:id="@+id/action_a_propos"
+        android:title="@string/menu_a_propos"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/action_deconnexion"
+        android:title="@string/menu_deconnexion"
+        app:showAsAction="never" />
+</menu>
